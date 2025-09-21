@@ -1,0 +1,11 @@
+:root{--card:#081a22;--accent1:#00e5ff;--accent2:#00ff88}
+body{background:#06131a;color:#d5f5ff;font-family:sans-serif;margin:0}
+.nav{background:#081a22;padding:10px;display:flex;justify-content:space-between}
+.btn{display:inline-block;padding:10px 14px;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#000;border-radius:8px;text-decoration:none;margin-top:10px}
+.section{padding:40px}
+.pricing{display:grid;gap:20px;grid-template-columns:1fr}
+@media(min-width:900px){.pricing{grid-template-columns:repeat(3,1fr)}}
+.price-card{background:var(--card);padding:20px;border-radius:12px;border:1px solid #142631;text-align:center;transition:.2s}
+.price-card:hover{transform:translateY(-4px)}
+.price-card .price{font-size:1.5rem;font-weight:900}
+.price-card .was{text-decoration:line-through;opacity:.6}
